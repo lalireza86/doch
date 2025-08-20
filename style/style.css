@@ -1,0 +1,156 @@
+body{
+    padding: 10px 20px;
+    background-color: aqua;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.menuOne{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.item-menu{
+    display: flex;
+    position: absolute;
+    left: -300px;
+    transition: 1s all ease-out;
+}
+.img{
+    width: 550px;
+    height: 200px;
+}
+.active{
+    width: 220px;
+    height: 100vh;
+    background-color: red;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: space-around;
+    gap: 10px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    list-style: none;
+    transition: 1s all ease-in;
+    
+}
+button{
+    background-color: transparent;
+    border: none;
+}
+.menuBtn{
+    display: block;
+}
+.writing{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+h2{
+    text-align: center;
+}
+p{
+    text-align: center;
+    font-size: small;
+}
+.nav{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+.btn-start{
+    background-color: black;
+    width: 120px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    color: green;
+    justify-content: center;
+    border-radius: 20px;
+}
+.dark{
+    background-color: #110125;
+    color: white;
+    transition: 1s all; 
+    
+}
+.pic{
+    width: 250px;
+}
+@media only screen and (min-width:900px){
+header{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+    
+}
+.menuOne{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.active{
+display: none;
+}
+button{
+    background-color: transparent;
+    border: none;
+}
+.menuBtn{
+    display: none;
+}
+.nav{
+    display: flex;
+    flex-direction:row-reverse;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+.pic{
+    width:350px;
+}
+.writing{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 2px;
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+p{
+    text-align:center;
+    font-size: larger;
+}
+.btn-start{
+    background-color: black;
+    width: 150px;
+    padding: 20px;
+    display: flex;
+    align-items:end;
+    gap: 3px;
+    color: white;
+    justify-content: center;
+    border-radius:3px;
+    transition: all 5.0s;
+}
+.btn-start:hover{
+    background-color: darkblue;
+    color: black;
+    border: 2px solid black;
+    border-radius:50px;
+}
+
+}
